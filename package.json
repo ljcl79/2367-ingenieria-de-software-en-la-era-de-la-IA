@@ -7,13 +7,15 @@
     "dev": "pnpm --parallel -r run dev",
     "build": "pnpm -r run build",
     "lint": "pnpm -r run lint",
-    "test": "pnpm --filter backend run test",
+    "test": "pnpm -r run test",
     "test:e2e": "pnpm --filter backend run test:e2e",
 
     "frontend:dev": "pnpm --filter frontend run dev",
     "frontend:build": "pnpm --filter frontend run build",
     "frontend:lint": "pnpm --filter frontend run lint",
     "frontend:preview": "pnpm --filter frontend run preview",
+    "frontend:test": "pnpm --filter frontend run test",
+    "frontend:test:watch": "pnpm --filter frontend run test:watch",
 
     "backend:dev": "pnpm --filter backend run start:dev",
     "backend:start": "pnpm --filter backend run start",
