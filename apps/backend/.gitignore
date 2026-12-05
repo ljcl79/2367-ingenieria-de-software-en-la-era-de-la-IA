@@ -18,3 +18,8 @@ logs/
 # Temporales
 .temp/
 .tmp/
+
+# Bases SQLite locales
+*.db
+*.db-wal
+*.db-shm

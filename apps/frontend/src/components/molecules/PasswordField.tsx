@@ -14,7 +14,7 @@ export function PasswordField(props: PasswordFieldProps) {
       trailing={
         <button
           type="button"
-          className="cursor-pointer text-muted hover:text-foreground"
+          className="flex size-8 cursor-pointer items-center justify-center rounded-lg text-muted hover:text-foreground"
           aria-label={visible ? 'Ocultar contraseña' : 'Mostrar contraseña'}
           onClick={() => setVisible((value) => !value)}
         >

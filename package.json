@@ -9,14 +9,13 @@
     "lint": "pnpm -r run lint",
     "test": "pnpm -r run test",
     "test:e2e": "pnpm --filter backend run test:e2e",
-
     "frontend:dev": "pnpm --filter frontend run dev",
     "frontend:build": "pnpm --filter frontend run build",
     "frontend:lint": "pnpm --filter frontend run lint",
     "frontend:preview": "pnpm --filter frontend run preview",
     "frontend:test": "pnpm --filter frontend run test",
     "frontend:test:watch": "pnpm --filter frontend run test:watch",
-
+    "frontend:test:a11y": "pnpm --filter frontend run test:a11y",
     "backend:dev": "pnpm --filter backend run start:dev",
     "backend:start": "pnpm --filter backend run start",
     "backend:debug": "pnpm --filter backend run start:debug",
@@ -27,6 +26,8 @@
     "backend:test": "pnpm --filter backend run test",
     "backend:test:watch": "pnpm --filter backend run test:watch",
     "backend:test:cov": "pnpm --filter backend run test:cov",
-    "backend:test:e2e": "pnpm --filter backend run test:e2e"
+    "backend:test:e2e": "pnpm --filter backend run test:e2e",
+    "backend:db:generate": "pnpm --filter backend run db:generate",
+    "backend:db:seed": "pnpm --filter backend run db:seed"
   }
 }

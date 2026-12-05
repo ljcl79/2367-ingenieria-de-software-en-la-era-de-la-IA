@@ -20,12 +20,12 @@ export function FormField({ label, error, trailing, id, ...props }: FormFieldPro
       <div className="relative">
         <Input
           id={inputId}
-          className={trailing ? 'pr-12' : ''}
+          className={trailing ? 'pr-10' : ''}
           aria-invalid={error ? true : undefined}
           aria-describedby={error ? errorId : undefined}
           {...props}
         />
-        {trailing && <div className="absolute inset-y-0 right-3 flex items-center">{trailing}</div>}
+        {trailing && <div className="absolute inset-y-0 right-2 flex items-center">{trailing}</div>}
       </div>
       {error && (
         <p id={errorId} className="text-xs text-danger">
