@@ -10,4 +10,12 @@ describe('Input', () => {
 
     expect(screen.getByRole('textbox')).toHaveValue('ana')
   })
+
+  it('se puede enfocar con el teclado aunque tenga un error', async () => {
+    render(<Input aria-label="Nombre" aria-invalid />)
+
+    await userEvent.tab()
+
+    expect(screen.getByRole('textbox', { name: 'Nombre' })).toHaveFocus()
+  })
 })
