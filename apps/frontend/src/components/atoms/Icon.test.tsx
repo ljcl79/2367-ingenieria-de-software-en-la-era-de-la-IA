@@ -8,4 +8,10 @@ describe('Icon', () => {
     expect(container.querySelector('svg')).toHaveAttribute('aria-hidden', 'true')
     expect(container.querySelector('path')).toHaveAttribute('d')
   })
+
+  it('puede rellenar el trazo', () => {
+    const { container } = render(<Icon name="heart" filled />)
+
+    expect(container.querySelector('svg')).toHaveAttribute('fill', 'currentColor')
+  })
 })

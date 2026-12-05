@@ -5,7 +5,7 @@ import { AuthLayout } from '../components/templates/AuthLayout.tsx'
 
 export function NotFoundPage() {
   return (
-    <AuthLayout bannerSrc="/banner-login.png" bannerAlt="Code Connect">
+    <AuthLayout banner="/banner-login" bannerAlt="Code Connect">
       <div className="flex flex-col items-start gap-4">
         <Heading>Página no disponible</Heading>
         <Text>Esta página no existe o todavía no está lista.</Text>

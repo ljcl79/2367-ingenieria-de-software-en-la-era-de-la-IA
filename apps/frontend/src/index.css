@@ -1,17 +1,35 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-background: #01080e;
-  --color-surface: #171d1f;
-  --color-field: #212a2c;
-  --color-line: #2e3638;
-  --color-accent: #81fe88;
-  --color-foreground: #e1e1e1;
-  --color-muted: #bcbcbc;
-  --color-danger: #ff8f8f;
+  /* Paleta del proyecto: único lugar con valores hexadecimales */
+  --color-ink-950: #01080e;
+  --color-ink-900: #171d1f;
+  --color-ink-800: #222a2d;
+  --color-ink-700: #2e383c;
+  --color-ink-400: #888888;
+  --color-ink-300: #bcbcbc;
+  --color-ink-200: #e1e1e1;
+  --color-mint-300: #81fe88;
+  --color-mint-950: #002105;
+  --color-coral-300: #ff8f8f;
 
-  --font-sans: 'Instrument Sans', system-ui, sans-serif;
+  --font-sans: 'Instrument Sans Variable', system-ui, sans-serif;
   --font-heading: 'Mulish', system-ui, sans-serif;
+  --font-mono: 'Source Code Pro', ui-monospace, monospace;
+}
+
+/* Alias semánticos: es lo que usan los componentes */
+@theme inline {
+  --color-background: var(--color-ink-950);
+  --color-surface: var(--color-ink-900);
+  --color-field: var(--color-ink-800);
+  --color-line: var(--color-ink-700);
+  --color-control: var(--color-ink-400);
+  --color-foreground: var(--color-ink-200);
+  --color-muted: var(--color-ink-300);
+  --color-accent: var(--color-mint-300);
+  --color-on-accent: var(--color-mint-950);
+  --color-danger: var(--color-coral-300);
 }
 
 body {
