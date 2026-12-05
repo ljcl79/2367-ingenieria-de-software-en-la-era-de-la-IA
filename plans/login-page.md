@@ -52,3 +52,4 @@ Cada componente con su `*.test.tsx` al lado.
 ## Verificación
 - `pnpm test` (frontend y backend), `pnpm lint` y `pnpm build` en verde.
 - `pnpm frontend:dev`, abrir http://localhost:5173/login y comparar visualmente con `login.png`; probar el ojo de la contraseña, la validación con campos vacíos y el enlace a `/register`.
+
