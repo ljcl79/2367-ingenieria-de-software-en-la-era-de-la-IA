@@ -45,6 +45,9 @@ La verificación de tipos del frontend ocurre en `pnpm frontend:build` (`tsc -b`
 
 Los atajos de la raíz están en `package.json`; al añadir un script a una app, añade también su atajo `frontend:*` o `backend:*`.
 
+
+Usa siempre axios como libreria de peticiones via http
+
 ## Frontend
 
 - **Atomic design:** los componentes viven en `src/components/{atoms,molecules,organisms,templates}` y las páginas en `src/pages`. Un componente solo importa de niveles inferiores (una molécula usa átomos, nunca organismos). La obtención de datos va en las páginas, no en átomos ni moléculas.
