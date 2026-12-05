@@ -1,0 +1,30 @@
+{
+  "name": "code-connect",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "dev": "pnpm --parallel -r run dev",
+    "build": "pnpm -r run build",
+    "lint": "pnpm -r run lint",
+    "test": "pnpm --filter backend run test",
+    "test:e2e": "pnpm --filter backend run test:e2e",
+
+    "frontend:dev": "pnpm --filter frontend run dev",
+    "frontend:build": "pnpm --filter frontend run build",
+    "frontend:lint": "pnpm --filter frontend run lint",
+    "frontend:preview": "pnpm --filter frontend run preview",
+
+    "backend:dev": "pnpm --filter backend run start:dev",
+    "backend:start": "pnpm --filter backend run start",
+    "backend:debug": "pnpm --filter backend run start:debug",
+    "backend:prod": "pnpm --filter backend run start:prod",
+    "backend:build": "pnpm --filter backend run build",
+    "backend:lint": "pnpm --filter backend run lint",
+    "backend:format": "pnpm --filter backend run format",
+    "backend:test": "pnpm --filter backend run test",
+    "backend:test:watch": "pnpm --filter backend run test:watch",
+    "backend:test:cov": "pnpm --filter backend run test:cov",
+    "backend:test:e2e": "pnpm --filter backend run test:e2e"
+  }
+}

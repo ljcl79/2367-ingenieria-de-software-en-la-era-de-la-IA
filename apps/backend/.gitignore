@@ -1,0 +1,20 @@
+# Compilación
+dist/
+node_modules/
+*.tsbuildinfo
+
+# Pruebas
+coverage/
+
+# Logs
+logs/
+*.log
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Temporales
+.temp/
+.tmp/
